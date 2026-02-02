@@ -1,0 +1,19 @@
+# Terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform lock info (optional – usually safe to keep)
+.terraform.lock.hcl
+
+# Variable files (often contain secrets)
+*.tfvars
+
+# SSH keys
+*.pem
+
+# OS / editor files
+.vscode/
+.DS_Store
